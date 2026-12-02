@@ -445,7 +445,7 @@ function drawHarvestBasket(ctx, state, x, y) {
     HIT.buttons.push({ id: 'sellall', x: bx, y: by, w: bw, h: bh });
   }
   ctx.fillStyle = '#e8dcc8'; ctx.font = '11px Georgia, serif';
-  ctx.fillText('Click a basket item in Prices to sell one crop at a time.', x + 20, y + 68);
+  ctx.fillText('Sell the whole basket with the green button, or deliver orders to neighbours.', x + 20, y + 68);
 }
 
 function drawToast(ctx, state) {
